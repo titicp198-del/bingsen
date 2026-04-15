@@ -1,0 +1,96 @@
+/* ====== RESPONSIVE DESIGN ====== */
+@media (max-width: 992px) {
+    .industry-cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+        max-width: 600px;
+    }
+}
+
+@media (max-width: 768px) {
+    html {
+        font-size: 14px;
+    }
+
+    .container {
+        padding: 0 var(--space-md);
+    }
+
+    .hero-title {
+        font-size: 2.5rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1.25rem;
+    }
+
+    .industry-cards-grid {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        gap: var(--space-md);
+    }
+
+    .btn {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    /* 移动端导航调整 */
+    .main-nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: var(--color-bg-white);
+        flex-direction: column;
+        padding: var(--space-lg);
+        box-shadow: var(--shadow-hover);
+        border-top: 1px solid var(--color-border);
+    }
+
+    .main-nav.active {
+        display: flex;
+    }
+
+    .nav-search {
+        display: none;
+    }
+
+    .mobile-menu-btn {
+        display: block;
+    }
+
+    .industry-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .certification-content {
+        gap: var(--space-md);
+    }
+
+    .certification-item {
+        font-size: 0.75rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-title {
+        font-size: 2rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1.125rem;
+    }
+
+    .section-title {
+        font-size: 2rem;
+    }
+
+    .section-subtitle {
+        font-size: 1.125rem;
+    }
+}

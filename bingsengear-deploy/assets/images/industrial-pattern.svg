@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+    <defs>
+        <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+            <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.1"/>
+        </pattern>
+        <linearGradient id="bg-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#002D62" stop-opacity="0.9"/>
+            <stop offset="100%" stop-color="#001a3d" stop-opacity="0.9"/>
+        </linearGradient>
+    </defs>
+    
+    <!-- Background -->
+    <rect width="1200" height="800" fill="url(#bg-gradient)"/>
+    <rect width="1200" height="800" fill="url(#grid)"/>
+    
+    <!-- Industrial Elements -->
+    <g fill="#ffffff" fill-opacity="0.05">
+        <!-- Cleanroom / Semiconductor -->
+        <rect x="200" y="100" width="300" height="150" rx="4"/>
+        <rect x="220" y="120" width="260" height="110" rx="2"/>
+        
+        <!-- Energy Storage -->
+        <rect x="600" y="100" width="300" height="150" rx="4"/>
+        <circle cx="750" cy="175" r="40"/>
+        <circle cx="690" cy="175" r="30"/>
+        <circle cx="810" cy="175" r="30"/>
+        
+        <!-- Robotics -->
+        <circle cx="350" cy="400" r="60"/>
+        <rect x="320" y="380" width="60" height="40" rx="2"/>
+        <rect x="370" y="380" width="60" height="40" rx="2"/>
+        
+        <!-- Safety Equipment -->
+        <circle cx="750" cy="400" r="60"/>
+        <path d="M750,340 L750,460 M690,400 L810,400"/>
+        
+        <!-- Piping / Fluid Systems -->
+        <path d="M150,550 L450,550 L300,650 Z" stroke="#ffffff" stroke-opacity="0.05" fill="none" stroke-width="2"/>
+        <circle cx="150" cy="550" r="8" fill="#ffffff" fill-opacity="0.05"/>
+        <circle cx="450" cy="550" r="8" fill="#ffffff" fill-opacity="0.05"/>
+        <circle cx="300" cy="650" r="8" fill="#ffffff" fill-opacity="0.05"/>
+        
+        <!-- Structural Elements -->
+        <path d="M650,550 L950,550 L800,650 Z" stroke="#ffffff" stroke-opacity="0.05" fill="none" stroke-width="2"/>
+        <rect x="680" cy="570" width="40" height="60" rx="2"/>
+        <rect x="780" cy="570" width="40" height="60" rx="2"/>
+        <rect x="880" cy="570" width="40" height="60" rx="2"/>
+    </g>
+</svg>

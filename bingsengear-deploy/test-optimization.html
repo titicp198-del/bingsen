@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BINGSEN GEAR - Optimization Test</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .test-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px;
+        }
+        
+        .test-section {
+            margin: 40px 0;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+        
+        .test-title {
+            color: #003366;
+            margin-bottom: 20px;
+        }
+        
+        .visualization {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .checklist {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .checklist li {
+            padding: 8px 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .checklist li::before {
+            content: "✓";
+            color: #28a745;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="test-container">
+        <h1>BINGSEN GEAR 页面优化测试</h1>
+        <p>验证所有优化是否已正确实施</p>
+        
+        <div class="test-section">
+            <h2 class="test-title">✅ 优化项目检查清单</h2>
+            <ul class="checklist">
+                <li>移除中心巨大的黑色图标</li>
+                <li>改为左图右文布局</li>
+                <li>左侧放置高质感工业零件微距照片占位符</li>
+                <li>右侧保留使命陈述和3个勾选要点</li>
+                <li>Quality板块：01-03质量流程改为横向三栏排列</li>
+                <li>证书视觉化：ISO 9001, CE, AED RATED, SEMI F57转为灰色线性图标</li>
+                <li>增加板块之间的padding（间距）</li>
+                <li>增加字间距与留白</li>
+            </ul>
+        </div>
+        
+        <div class="test-section">
+            <h2 class="test-title">📐 间距系统验证</h2>
+            <div class="visualization">
+                <h3>CSS变量间距系统：</h3>
+                <p>--space-xxxl: 64px (已增加50%用于板块间距)</p>
+                <p>--space-xxl: 48px</p>
+                <p>--space-xl: 32px</p>
+                <p>--space-lg: 24px</p>
+                <p>--space-md: 16px</p>
+                <p>--space-sm: 8px</p>
+                <p>--space-xs: 4px</p>
+            </div>
+        </div>
+        
+        <div class="test-section">
+            <h2 class="test-title">🎨 视觉设计改进</h2>
+            <div class="visualization">
+                <h3>证书图标设计：</h3>
+                <p>• ISO 9001: 对勾图标 (灰色线性)</p>
+                <p>• CE: 加号图标 (灰色线性)</p>
+                <p>• AED: 盾牌图标 (灰色线性)</p>
+                <p>• SEMI F57: 十字加圆圈图标 (灰色线性)</p>
+                <p>悬停效果：图标变为品牌蓝色 (#003366)</p>
+            </div>
+        </div>
+        
+        <div class="test-section">
+            <h2 class="test-title">📱 响应式设计</h2>
+            <div class="visualization">
+                <h3>断点设置：</h3>
+                <p>• 992px: 桌面到平板切换</p>
+                <p>• 768px: 平板到手机切换</p>
+                <p>• 480px: 小手机适配</p>
+                <p>所有布局在移动端自动调整为单列</p>
+            </div>
+        </div>
+        
+        <div class="test-section">
+            <h2 class="test-title">🔗 测试链接</h2>
+            <p><a href="index.html" style="color: #003366; text-decoration: none; font-weight: bold;">→ 查看优化后的首页</a></p>
+            <p><a href="news.html" style="color: #003366; text-decoration: none; font-weight: bold;">→ 查看新闻页面</a></p>
+        </div>
+    </div>
+</body>
+</html>

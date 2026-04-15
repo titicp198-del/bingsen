@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BINGSEN GEAR - Visual Updates Test</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .test-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px;
+        }
+        
+        .test-section {
+            margin: 40px 0;
+            padding: 30px;
+            border: 1px solid #e0e0e0;
+            border-radius: 12px;
+            background: #f8f9fa;
+        }
+        
+        .test-title {
+            color: #003366;
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+        }
+        
+        .visual-preview {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border: 1px solid #ddd;
+        }
+        
+        .checklist {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .checklist li {
+            padding: 10px 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .checklist li:last-child {
+            border-bottom: none;
+        }
+        
+        .checklist li::before {
+            content: "✓";
+            color: #28a745;
+            font-weight: bold;
+            width: 24px;
+            height: 24px;
+            background: #f0f9f0;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .preview-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+        
+        .preview-item {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #e0e0e0;
+        }
+        
+        .icon-preview {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin: 10px 0;
+            padding: 10px;
+            background: #f8f9fa;
+            border-radius: 6px;
+        }
+        
+        .icon-preview svg {
+            width: 24px;
+            height: 24px;
+            stroke: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="test-container">
+        <h1>BINGSEN GEAR 视觉更新测试</h1>
+        <p>验证所有精准视觉替换是否已正确实施</p>
+        
+        <div class="test-section">
+            <h2 class="test-title">✅ 精准视觉替换检查清单</h2>
+            <ul class="checklist">
+                <li><strong>关于我们 (About Section)</strong>: 移除黑色占位图，改为左图右文布局</li>
+                <li><strong>左侧图片</strong>: 插入高质量工业零件微距照片占位符</li>
+                <li><strong>质量标准 (Quality Section)</strong>: 标题下方增加横向背景窄图</li>
+                <li><strong>背景窄图透明度</strong>: 设置为 0.1</li>
+                <li><strong>行业板块 (Technical Solutions)</strong>: 卡片图标改为细线条风格</li>
+                <li><strong>排版微调</strong>: 01, 02, 03流程文字改为横向三列卡片布局</li>
+                <li><strong>板块间距</strong>: 所有板块增加 padding-top: 60px</li>
+                <li><strong>呼吸感优化</strong>: 保持页面充足的留白和间距</li>
+            </ul>
+        </div>
+        
+        <div class="test-section">
+            <h2 class="test-title">🖼️ 图片替换预览</h2>
+            <div class="visual-preview">
+                <h3>About Section - 左图右文布局</h3>
+                <p>• 左侧: 工业零件微距照片 (渐变背景占位符)</p>
+                <p>• 右侧: BINGSEN GEAR使命陈述 + 3个勾选要点</p>
+                <p>• 布局: 网格布局 (1fr 1fr)，响应式适配</p>
+            </div>
+            
+            <div class="visual-preview">
+                <h3>Quality Section - 背景窄图</h3>
+                <p>• 位置: "Uncompromising Quality Standards"标题下方</p>
+                <p>• 尺寸: 120px高度，全宽度</p>
+                <p>• 透明度: 0.1 (低透明度背景)</p>
+                <p>• 内容: 工业精度主题背景图</p>
+            </div>
+        </div>
+        
+        <div class="test-section">
+            <h2 class="test-title">🎨 细线条图标设计</h2>
+            <div class="preview-grid">
+                <div class="preview-item">
+                    <h4>半导体行业图标</h4>
+                    <div class="icon-preview">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                            <path d="M8 8h8M8 12h8M8 16h5"/>
+                        </svg>
+                        <span>细线条芯片图标</span>
+                    </div>
+                </div>
+                
+                <div class="preview-item">
+                    <h4>氢能行业图标</h4>
+                    <div class="icon-preview">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M12 2v4M12 18v4M2 12h4M18 12h4"/>
+                        </svg>
+                        <span>细线条能源图标</span>
+                    </div>
+                </div>
+                
+                <div class="preview-item">
+                    <h4>自动化行业图标</h4>
+                    <div class="icon-preview">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="12" cy="8" r="3"/>
+                            <path d="M12 11v10M8 14h8"/>
+                            <circle cx="8" cy="18" r="1"/>
+                            <circle cx="16" cy="18" r="1"/>
+                        </svg>
+                        <span>细线条机器人图标</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="test-section">
+            <h2 class="test-title">📐 间距系统验证</h2>
+            <div class="visual-preview">
+                <h3>板块顶部间距: 60px</h3>
+                <p>已更新的section:</p>
+                <ul>
+                    <li>• Strategic About Section: padding-top: 60px</li>
+                    <li>• Quality Assurance Section: padding-top: 60px</li>
+                    <li>• Solutions Section: padding-top: 60px</li>
+                    <li>• RFQ Section: padding-top: 60px</li>
+                </ul>
+                <p><strong>效果</strong>: 页面更有呼吸感，避免视觉疲劳</p>
+            </div>
+        </div>
+        
+        <div class="test-section">
+            <h2 class="test-title">🔗 测试链接</h2>
+            <p><a href="index.html" style="color: #003366; text-decoration: none; font-weight: bold; padding: 10px 20px; background: #f0f7ff; border-radius: 6px; display: inline-block;">→ 查看更新后的首页</a></p>
+            <p><a href="test-optimization.html" style="color: #003366; text-decoration: none; font-weight: bold; padding: 10px 20px; background: #f0f7ff; border-radius: 6px; display: inline-block;">→ 查看优化测试页面</a></p>
+        </div>
+        
+        <div class="test-section">
+            <h2 class="test-title">📝 实际使用说明</h2>
+            <div class="visual-preview">
+                <h4>图片替换指南:</h4>
+                <p>1. <strong>About Section图片</strong>: 替换注释中的Unsplash链接</p>
+                <p>2. <strong>Quality背景图</strong>: 替换注释中的Unsplash链接</p>
+                <p>3. <strong>实际代码位置</strong>: 查看index.html中的注释部分</p>
+                <p>4. <strong>推荐图片尺寸</strong>: About图片(500px高度)，Quality背景(120px高度)</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
